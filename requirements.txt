@@ -1,0 +1,19 @@
+# Orchestration & LLMs
+langgraph==1.0.2
+langchain-core==1.1.0
+langchain-ollama==1.0.0
+langchain-groq==1.0.0
+pydantic==2.12.4
+python-dotenv==1.2.1
+
+pandas
+numpy
+scipy==1.16.3
+duckdb==1.4.2
+
+matplotlib
+seaborn
+
+streamlit==1.51.0
+fastapi==0.143.3
+uvicorn[standard]==0.54.0
